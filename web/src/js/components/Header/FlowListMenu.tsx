@@ -97,6 +97,15 @@ export function ResumeAll() {
             >
                 拦截管理
             </Button>
+            <Button
+                className="btn-sm"
+                title="打开自定义变量配置弹窗"
+                icon="braces"
+                iconClassName="text-success"
+                onClick={() => dispatch(setActiveModal("VariablesModal"))}
+            >
+                自定义变量配置
+            </Button>
         </div>
     );
 }
